@@ -14,6 +14,7 @@ VeriResearch is an autonomous research platform built for engineering and scient
 
 ## 🏛️ System Architecture
 
+```text
 [User Input: Topic]
          │
          ▼
@@ -50,7 +51,7 @@ VeriResearch is an autonomous research platform built for engineering and scient
 ┌────────────────────────────────────────────────────────┐
 │ Executive Dark Dashboard + Interactive RAG Q&A Engine │
 └────────────────────────────────────────────────────────┘
-
+```
 
 ## 🚀 How to Run the Project
 
